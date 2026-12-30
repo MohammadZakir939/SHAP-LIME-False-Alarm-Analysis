@@ -1,0 +1,8 @@
+training.csv
+testing.csv
+train.csv
+test.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
